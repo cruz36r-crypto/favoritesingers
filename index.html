@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Favorite Singers</title>
+    <!--links to Bootstrap's css stylesheet -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<!--adds orange background color to the page-->
+
+<body class="bg-warning">
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">My Favorite Singers</h1>
+        <div class="row">
+
+            <!--makes a image column-->
+            <div class="col-sm-4">
+                <img src="images/download.jpg" class="img-fluid rounded" alt="Pitbull">
+            </div>
+
+            <!--makes a table column-->
+            <div class="col-sm-8">
+                <!--styles the table using bootstrap-->
+                <table class="table table-striped table-bordered">
+                    <thead class="table-warning">
+                        <!--header names-->
+                        <tr>
+                            <th>Name</th>
+                            <th>Date of Birth</th>
+                            <th>Best Song(s)</th>
+                        </tr>
+                    </thead>
+                    <!--table body will be filled by the info in the main.js file-->
+                    <tbody id="singer-table-body"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!--main.js file for page-->
+    <script src="js/main.js"></script>
+    <!--bootsrap js bundle-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+</body>
